@@ -6,7 +6,7 @@
 module.exports = {
   apps: [{
     name: "ineffa",
-    script: "./gemineffa.js",
+    script: "./ineffer.js",
     watch: false,
     kill_timeout: 3000,
     wait_ready: true,

@@ -1,8 +1,8 @@
 {
-  "name": "discord-gemineffa-v1",
+  "name": "ineffa",
   "version": "1.0.0",
   "description": "",
-  "main": "gemineffa.js",
+  "main": "ineffer.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
