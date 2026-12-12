@@ -33,13 +33,13 @@ ineffa is a versatile, ai-powered discord bot based on the character, ineffa fro
 
 1.  **clone the repository:**
     ```bash
-    git clone https://github.com/toastylol/discord-gemineffa-v1 ineffa
+    git clone https://github.com/toastylol/Ineffa Ineffa
     cd ineffa
     ```
 
 2.  **install dependencies:**
     ```bash
-    npm install discord.js @google/generative-ai dotenv pm2
+    npm install
     ```
 
 3.  **configure environment variables:**
